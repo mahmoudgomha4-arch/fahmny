@@ -1,0 +1,17 @@
+{
+  "name": "Fahmny | فهمني",
+  "short_name": "Fahmny",
+  "start_url": "index.html",
+  "display": "standalone",
+  "lang": "ar",
+  "dir": "rtl",
+  "theme_color": "#0a45ff",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "assets/img/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

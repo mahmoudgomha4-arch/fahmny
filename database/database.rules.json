@@ -1,0 +1,61 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "platformSettings": {
+      ".read": true
+    },
+    "subjects": {
+      ".read": true
+    },
+    "lessons": {
+      ".read": true
+    },
+    "faq": {
+      ".read": true
+    },
+    "books": {
+      ".read": true
+    },
+    "exams": {
+      ".read": true
+    },
+    "achievements": {
+      ".read": true
+    },
+    "questions": {
+      ".read": "auth!=null"
+    },
+    "notifications": {
+      ".read": "auth!=null"
+    },
+    "users": {
+      "$uid": {
+        ".read": "auth!=null&&auth.uid===$uid||root.child('admins/'+auth.uid).exists()",
+        ".write": "auth!=null&&auth.uid===$uid"
+      }
+    },
+    "readingProgress": {
+      "$uid": {
+        ".read": "auth!=null&&auth.uid===$uid||root.child('admins/'+auth.uid).exists()",
+        ".write": "auth!=null&&auth.uid===$uid"
+      }
+    },
+    "favorites": {
+      "$uid": {
+        ".read": "auth!=null&&auth.uid===$uid||root.child('admins/'+auth.uid).exists()",
+        ".write": "auth!=null&&auth.uid===$uid"
+      }
+    },
+    "results": {
+      "$uid": {
+        ".read": "auth!=null&&auth.uid===$uid||root.child('admins/'+auth.uid).exists()",
+        ".write": "auth!=null&&auth.uid===$uid"
+      }
+    },
+    "aiSettings": {
+      ".read": false,
+      ".write": false
+    }
+  }
+}

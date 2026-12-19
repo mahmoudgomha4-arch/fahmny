@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مكتبة Fahmny | ملازم وبنوك أسئلة</title>
+<meta name="description" content="مكتبة Fahmny الرقمية: ملازم شرح وبنوك أسئلة لمواد IT، اقرأ داخل الموقع وكمّل من آخر صفحة.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/library.css"></head><body>
+<nav class="lb-nav"><a class="lb-logo" href="index.html">Fahmny</a><div class="lb-links"><a href="#shelf">المكتبة</a><a href="index.html">المواد والاختبارات</a></div><button id="thm" aria-label="تبديل الوضع الداكن">🌙</button></nav>
+<section class="lb-hero" id="hero"><div id="float" aria-hidden="true"></div>
+ <div class="lb-copy"><h1>كتبك الدراسية<br><span>جاهزة تتحرك</span></h1>
+ <p>ملازم شرح وبنوك أسئلة لكل مادة. اقرأ، احفظ مفضلتك، وكمّل من آخر صفحة وصلت لها.</p>
+ <div class="lb-cta"><a class="lb-btn" href="#shelf">تصفح المكتبة</a><button class="lb-btn ghost" id="cont" hidden></button></div>
+ <div class="lb-stats"><div><b id="n1">0</b>كتاب</div><div><b id="n2">0</b>مادة</div><div><b id="n3">0</b>صفحة</div></div><small id="status" class="mut"></small></div></section>
+<main id="shelf" class="lb-wrap"><h2>المكتبة</h2>
+ <div class="lb-tools"><input id="q" type="search" placeholder="ابحث باسم الكتاب أو المادة…" aria-label="بحث"><select id="fsub" aria-label="المادة"></select><select id="fgr" aria-label="الصف"></select><select id="fsem" aria-label="الفصل"></select><select id="fyr" aria-label="السنة"></select></div>
+ <div class="lb-tabs" id="tabs"><button class="on" data-t="all">الكل</button><button data-t="new">الجديدة</button><button data-t="top">الأكثر قراءة</button><button data-t="fav">المفضلة ♥</button><button data-t="recent">قرأتها مؤخراً</button></div>
+ <div id="grid" class="lb-grid" aria-live="polite"></div></main>
+<div id="modal" class="lb-ov" hidden><div class="lb-box" role="dialog" aria-modal="true"><button class="x" id="mx" aria-label="إغلاق">✕</button><div id="mb"></div></div></div>
+<div id="reader" hidden><div class="rtop"><button id="rx" aria-label="إغلاق القراءة">✕</button><b id="rt"></b><span id="rn"></span><button id="fm" aria-label="تصغير الخط">A−</button><button id="fp" aria-label="تكبير الخط">A+</button><button id="nt" aria-label="وضع القراءة الليلي">🌓</button></div><div class="rbar"><i id="bar"></i></div><div id="rb"></div><div id="rf"><button id="prev">السابق →</button><button id="next">← التالي</button></div></div>
+<div id="toast" role="status"></div>
+<script src="js/db-seed.js"></script><script src="js/firebase-config.js"></script><script src="js/library.js"></script>
+</body></html>
